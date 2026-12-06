@@ -1,4 +1,4 @@
-# Controle de Entregas Urbanas 🚚
+# Controle de Entregas Urbanas 
 
 Esse projeto foi desenvolvido com o objetivo de praticar Python e colocar em prática alguns dos conceitos que venho aprendendo durante meus estudos.
 
